@@ -1,0 +1,6 @@
+{
+  "name": "StreamPulse",
+  "description": "Modern M3U/M3U8 IPTV and live stream player for personal playlists and legal media channels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">StreamPulse</string>
+    <string name="tagline">مشغل البث المباشر وقوائم M3U</string>
+
+    <string name="nav_channels">القنوات</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_playlists">القوائم</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="hero_title">استوديو البث الخاص بك</string>
+    <string name="hero_subtitle">أضف روابط قوائم M3U/M3U8 أو ملفات جهازك أو روابط البث المباشر بتجربة سلسة ومنظمة.</string>
+    <string name="action_add_playlist">إضافة رابط M3U</string>
+    <string name="action_import_file">استيراد ملف .M3U</string>
+    <string name="action_add_stream">إضافة رابط بث</string>
+    <string name="action_load_samples">تجربة بثوث مفتوحة</string>
+
+    <string name="search_channels_hint">ابحث عن قناة أو تصنيف…</string>
+    <string name="all_groups">الكل</string>
+    <string name="live_badge">مباشر</string>
+    <string name="channels_count">%1$d قناة</string>
+    <string name="playlists_count">%1$d قائمة</string>
+
+    <string name="empty_channels_title">لا توجد قنوات مضافة بعد</string>
+    <string name="empty_channels_subtitle">ألصق رابط قائمة M3U أو اختر ملف .m3u من جهازك، أو جرّب البثوث المفتوحة المجانية لاختبار المشغل فوراً.</string>
+    <string name="empty_favorites_title">قائمة المفضلة فارغة</string>
+    <string name="empty_favorites_subtitle">اضغط على أيقونة القلب بجانب أي قناة للوصول السريع إليها هنا.</string>
+    <string name="empty_playlists_title">لا توجد قوائم تشغيل</string>
+    <string name="empty_playlists_subtitle">أضف روابط M3U/M3U8 الخاصة بك أو استورد ملفاً محلياً من جهازك.</string>
+
+    <string name="dialog_add_m3u_title">إضافة رابط قائمة M3U</string>
+    <string name="dialog_playlist_name_label">اسم القائمة</string>
+    <string name="dialog_playlist_name_placeholder">مثال: قنوات الأخبار والوثائقيات</string>
+    <string name="dialog_playlist_url_label">رابط M3U / M3U8</string>
+    <string name="dialog_playlist_url_placeholder">https://example.com/playlist.m3u8</string>
+
+    <string name="dialog_add_channel_title">إضافة رابط بث مباشر</string>
+    <string name="dialog_channel_name_label">اسم القناة</string>
+    <string name="dialog_channel_group_label">التصنيف / المجموعة</string>
+    <string name="dialog_channel_url_label">رابط البث (HLS / MP4 / TS)</string>
+    <string name="dialog_channel_group_default">مخصصة</string>
+
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_save">استيراد وحفظ</string>
+    <string name="action_refresh">تحديث</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_back">رجوع</string>
+
+    <string name="player_aspect_fit">ملاءمة</string>
+    <string name="player_aspect_zoom">تكبير</string>
+    <string name="player_aspect_fill">ملء الشاشة</string>
+    <string name="player_fullscreen">ملء الشاشة</string>
+    <string name="player_exit_fullscreen">إنهاء ملء الشاشة</string>
+    <string name="player_mute">كتم الصوت</string>
+    <string name="player_unmute">تشغيل الصوت</string>
+    <string name="player_play">تشغيل</string>
+    <string name="player_pause">إيقاف مؤقت</string>
+    <string name="player_buffering">جاري تحميل البث…</string>
+    <string name="player_error_title">تعذر تشغيل البث</string>
+    <string name="player_up_next">قنوات أخرى في %1$s</string>
+    <string name="player_now_playing">يُعرض الآن</string>
+    <string name="player_favorite_toggle">تبديل المفضلة</string>
+
+    <string name="settings_appearance">المظهر</string>
+    <string name="settings_dark_mode">الوضع الليلي للاستوديو</string>
+    <string name="settings_dark_mode_desc">واجهة داكنة مريحة للمشاهدة الليلية</string>
+    <string name="settings_playback">التشغيل</string>
+    <string name="settings_auto_play">التشغيل التلقائي عند الفتح</string>
+    <string name="settings_auto_play_desc">بدء تشغيل البث مباشرة عند اختيار القناة</string>
+    <string name="settings_user_agent">معرّف المتصفح للبث (User-Agent)</string>
+    <string name="settings_legal_note_title">تنبيه الاستخدام القانوني</string>
+    <string name="settings_legal_note_body">تطبيق StreamPulse هو مشغل وسائط محايد ولا يتضمن أو يستضيف أي قنوات محمية بحقوق النشر. يتحمل المستخدم مسؤولية قانونية الروابط والقوائم التي يضيفها.</string>
+    <string name="settings_clear_history">مسح سجل المشاهدة</string>
+    <string name="settings_cleared">تم مسح سجل المشاهدة</string>
+
+    <string name="continue_watching">شوهدت مؤخراً</string>
+    <string name="error_invalid_url">يرجى إدخال رابط صحيح يبدأ بـ http:// أو https://</string>
+    <string name="error_empty_name">يرجى إدخال الاسم</string>
+    <string name="error_import_failed">تعذر تحميل القائمة: %1$s</string>
+    <string name="msg_playlist_imported">تم استيراد %1$d قناة</string>
+    <string name="msg_playlist_refreshed">تم تحديث %1$s (%2$d قناة)</string>
+    <string name="msg_samples_loaded">تم تحميل بثوث الاختبار المفتوحة</string>
+    <string name="local_file_source">ملف محلي</string>
+    <string name="custom_streams_playlist">روابطي المباشرة</string>
+    <string name="open_samples_playlist">بثوث اختبار مفتوحة (CC)</string>
+</resources>
